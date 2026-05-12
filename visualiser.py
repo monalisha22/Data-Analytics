@@ -28,7 +28,7 @@ def customer_segmentation_chart(df_customer_segment):
     df_customer_segment = df_customer_segment.sort_values("Margin%", ascending=False)
     ax = sns.barplot(data = df_customer_segment, x = 'Ship Mode', y = 'Margin%', palette='magma', hue='Ship Mode', legend=False)
 
-    plt.title("Profit Margin by Customer Segment", fontsize = 14)
+    plt.title("Profit Margin by Ship Mode", fontsize = 14)
     plt.ylabel("Margin(%)")
     plt.tight_layout()
     plt.savefig("customer_segments.png")
