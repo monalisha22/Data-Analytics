@@ -1,5 +1,5 @@
-# Data-Analytics
-**Automated Superstore Analytics Pipeline**
+# **Automated Superstore Analytics Pipeline**
+
 A modular data engineering project automating the end-to-end flow of Superstore data. Features include daily 8:00 AM task scheduling, automated data health reporting, and SQL-driven profitability analysis of regional and CRM segments to support data-driven decision-making.
 
 **Project Overview**
